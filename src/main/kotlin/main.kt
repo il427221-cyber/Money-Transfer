@@ -4,5 +4,5 @@ fun main() {
     if (commission < 35) {
         commission = 35
     }
-    println(commission)
+    println("$commission рублей")
 }
